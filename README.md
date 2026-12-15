@@ -27,8 +27,8 @@ Building clean, fast, mobile-first web apps, PWAs, and intuitive digital experie
 | :--- | :--- | :--- |
 | 🌿 **Al-Tayyibat Interactive Guide & "Tayyib" Assistant** | Offline-ready Arabic PWA & smart conversational assistant for the Al-Tayyibat diet with search, voice support, and persistent state. | [Live App](https://eltaybat-guide.web.app) • [Repo](https://github.com/ghamdy82-lab/eltaybat-guide) |
 | 📍 **Azwetna (عَزْوَتْنَا)** | Local community services directory PWA connecting New Cairo & Katameya residents directly with nearby craftsmen and services via Firebase. | [Live App](https://azwetna.web.app) • [Repo](https://github.com/ghamdy82-lab/ezwetna-pwa) |
-| 🍰 **Loqma & Basbousa (Basant Sweets)** | Responsive food ordering web app & digital menu backed by Firebase for a local home-food business. | [Repo](https://github.com/ghamdy82-lab/Basant_Sweets_Web_App-) |
-| ✈️ **Visora Travel App** | Modern travel experience web application with clean UI/UX architecture. | [Repo](https://github.com/ghamdy82-lab/Visora-Travel-App) |
+| 🍰 **Loqma & Basbousa (Basant Sweets)** | Responsive food ordering web app & digital menu backed by Firebase for a local home-food business. | [Live App](https://lokmawbasbosa.web.app/) • [Repo](https://github.com/ghamdy82-lab/Basant_Sweets_Web_App-) |
+| ✈️ **Visora Travel App** | Modern travel experience & tourism accounts web application with clean UI/UX architecture. | [Live App](https://visoraappfinal-1.vercel.app/) • [Repo](https://github.com/ghamdy82-lab/Visora-Travel-App) |
 | 📱 **AI Lingo (DEPI Graduation Project)** | English-learning mobile app — contributed UI/UX design in Figma and Flutter BLoC architecture. | [Repo](https://github.com/AhmedMedhatHamed/ai_lingo) |
 
 ---
