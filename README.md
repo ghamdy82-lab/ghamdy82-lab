@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Eng. Taghreed Hamdy
+# Hi 👋, I'm Taghreed Hamdy
 ### Frontend Developer • UI/UX Designer • Founder of **Webify Solutions**
 
 Building clean, fast, mobile-first web apps, PWAs, and intuitive digital experiences.
