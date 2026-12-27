@@ -43,6 +43,8 @@
 | 🍰 **Lokma & Basbousa** | Responsive e-commerce & digital menu PWA backed by Firebase Firestore with WhatsApp checkout, loyalty points & live admin panel. | [Live App](https://lokmawbasbosa.web.app) • [Repo](https://github.com/ghamdy82-lab/Basant_Sweets_Web_App-) |
 | 🌿 **Al-Tayyibat Guide & "Tayyib"** | Offline-ready Arabic/English food guide PWA featuring instant search and a smart conversational assistant ("Tayyib"). | [Live App](https://eltaybat-guide.web.app) • [Repo](https://github.com/ghamdy82-lab/eltaybat-guide) |
 | 📱 **AI-Lingo (DEPI Graduation Project)** | AI-powered English learning mobile app — contributed complete Light & Dark Mode UI/UX design in Figma and Flutter BLoC architecture. | [Repo](https://github.com/AhmedMedhatHamed/ai_lingo) |
+| 🌟 **Sahl & Baseet (سهل وبسيط)** | Mobile-first educational PWA for early-childhood & primary educators with organized lessons, interactive kids' games, dotted tracing whiteboard, auto certificates, WhatsApp reports & demo mode. | [Live Demo](https://sahl-w-baseet.web.app/?demo=1)<br>• [Repo](https://github.com/ghamdy82-lab/sahl-w-baseet) |
+
 
 ---
 
